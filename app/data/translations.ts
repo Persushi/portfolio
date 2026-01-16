@@ -30,7 +30,7 @@ about: {
     },
     skills: {
       title: "Habilidades & Tecnologías",
-      description: "Experiencia en metodologías ágiles, diseño de arquitectura, documentación técnica, API REST, GraphQL, microservicios, arquitectura hexagonal y buenas prácticas de desarrollo.",
+      description: "Experiencia en metodologías ágiles, diseño de arquitectura, documentación técnica, API REST, GraphQL, microservicios, arquitectura hexagonal, desarrollo móvil y buenas prácticas de desarrollo.",
       categories: {
         languages: "Lenguajes & Frameworks",
         databases: "Bases de Datos & ORM",
@@ -38,10 +38,10 @@ about: {
         tools: "Herramientas & Monitoreo"
       },
       items: {
-        languages: ["JavaScript", "TypeScript", "Python", "Node.js", "Express", "NestJS", "React", "Next.js", "Serverless"],
+        languages: ["JavaScript", "TypeScript", "Python", "Node.js", "Express", "NestJS", "React", "React Native", "Next.js", "Serverless"],
         databases: ["PostgreSQL", "MongoDB", "MySQL", "DynamoDB", "TypeORM", "Mongoose", "Redis"],
         devops: ["AWS", "Google Cloud", "Azure DevOps", "Docker", "GitHub", "GitHub Actions", "GitLab", "CI/CD", "Backstage"],
-        tools: ["Jest", "DataDog", "CloudWatch", "WebSockets", "VS Code", "IntelliJ IDEA", "Cursor", "Claude.ai", "ChatGPT"]
+        tools: ["Jest", "DataDog", "CloudWatch", "WebSockets", "Android Studio", "Figma", "VS Code", "IntelliJ IDEA", "Cursor", "Claude.ai", "ChatGPT"]
       }
     },
     experience: {
@@ -49,17 +49,18 @@ about: {
       jobs: [
         {
           company: "AVENGA LATAM",
-          position: "Software Developer",
+          position: "Backend & Mobile Developer",
           period: "JUN 2023 - PRESENTE",
           linkedIn: "https://www.linkedin.com/company/avenga",
           industry: "Transporte & Registros Médicos",
           description: [
             "Desarrollo de servicios serverless para un sistema de traslados hospitalarios de alta escalabilidad, trabajando con TypeScript y arquitectura AWS.",
+            "Desarrollo de aplicación móvil con React Native y Android Studio, siguiendo prototipos de Figma diseñados por un equipo UI/UX.",
             "Mantenimiento y evolución de una aplicación de gestión de importaciones para clientes en Polonia.",
             "Desarrollo de interfaz de monitoreo para vehículos eléctricos integrando scripts Python con dispositivos Raspberry Pi.",
             "Colaboración directa con producto y gerencia de tecnología en decisiones de arquitectura y diseño."
           ],
-          tags: ["TypeScript", "AWS", "Serverless", "Azure DevOps", "Python", "CI/CD"]
+          tags: ["TypeScript", "AWS", "Serverless", "React Native", "Android Studio", "Figma", "Azure DevOps", "Python", "CI/CD"]
         },
         {
           company: "CHUBUT IT",
@@ -185,7 +186,7 @@ about: {
     },
     skills: {
       title: "Skills & Technologies",
-      description: "Experience in agile methodologies, architecture design, technical documentation, REST APIs, GraphQL, microservices, hexagonal architecture, and best development practices.",
+      description: "Experience in agile methodologies, architecture design, technical documentation, REST APIs, GraphQL, microservices, hexagonal architecture, mobile development, and best development practices.",
       categories: {
         languages: "Languages & Frameworks",
         databases: "Databases & ORM",
@@ -193,10 +194,10 @@ about: {
         tools: "Tools & Monitoring"
       },
       items: {
-        languages: ["JavaScript", "TypeScript", "Python", "Node.js", "Express", "NestJS", "React", "Next.js", "Serverless"],
+        languages: ["JavaScript", "TypeScript", "Python", "Node.js", "Express", "NestJS", "React", "React Native", "Next.js", "Serverless"],
         databases: ["PostgreSQL", "MongoDB", "MySQL", "DynamoDB", "TypeORM", "Mongoose", "Redis"],
         devops: ["AWS", "Google Cloud", "Azure DevOps", "Docker", "GitHub", "GitHub Actions", "GitLab", "CI/CD", "Backstage"],
-        tools: ["Jest", "DataDog", "CloudWatch", "WebSockets", "VS Code", "IntelliJ IDEA", "Cursor", "Claude.ai", "ChatGPT"]
+        tools: ["Jest", "DataDog", "CloudWatch", "WebSockets", "Android Studio", "Figma", "VS Code", "IntelliJ IDEA", "Cursor", "Claude.ai", "ChatGPT"]
       }
     },
     experience: {
@@ -204,17 +205,18 @@ about: {
       jobs: [
         {
           company: "AVENGA LATAM",
-          position: "Software Developer",
+          position: "Backend & Mobile Developer",
           period: "JUN 2023 - PRESENT",
           linkedIn: "https://www.linkedin.com/company/avenga",
           industry: "Transport & Medical Records",
           description: [
             "Development of serverless services for a highly scalable hospital transport system, working with TypeScript and AWS architecture.",
+            "Mobile application development with React Native and Android Studio, following Figma prototypes designed by a UI/UX team.",
             "Maintenance and evolution of an import management application for clients in Poland.",
             "Development of monitoring interface for electric vehicles integrating Python scripts with Raspberry Pi devices.",
             "Direct collaboration with product and technology management on architecture and design decisions."
           ],
-          tags: ["TypeScript", "AWS", "Serverless", "Azure DevOps", "Python", "CI/CD"]
+          tags: ["TypeScript", "AWS", "Serverless", "React Native", "Android Studio", "Figma", "Azure DevOps", "Python", "CI/CD"]
         },
         {
           company: "CHUBUT IT",

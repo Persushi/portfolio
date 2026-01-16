@@ -676,13 +676,29 @@ html.glitch-font .hero-image-frame::after {
 .mandarina-image {
   width: auto;
   height: auto;
-  max-width: 70vw;
-  max-height: 70vh;
+  max-width: min(250px, 85vw);
+  max-height: min(250px, 45vh);
   object-fit: contain;
-  border-radius: 24px;
+  border-radius: 16px;
   box-shadow:
     0 20px 60px rgba(255, 140, 0, 0.4),
     0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+@media (min-width: 640px) {
+  .mandarina-image {
+    max-width: min(312px, 55vw);
+    max-height: min(312px, 50vh);
+    border-radius: 20px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .mandarina-image {
+    max-width: min(375px, 45vw);
+    max-height: min(375px, 55vh);
+    border-radius: 24px;
+  }
 }
 
 html.glitch-font .mandarina-image {
