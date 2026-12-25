@@ -15,8 +15,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Mateo Persich - Backend Developer",
-  description: "Portfolio de Mateo Persich, Backend Developer con más de 4 años de experiencia en Node.js, TypeScript, NestJS y AWS.",
+  title: "Mateo Persich - Software Engineer",
+  description: "Portfolio de Mateo Persich, Software Engineer con 6 años de experiencia en TypeScript, Node.js y AWS. Transporte y localización.",
 };
 
 export default function RootLayout({

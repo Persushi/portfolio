@@ -38,7 +38,7 @@ function MandarinaTrigger() {
       </span>
       <span className={`mandarina-image-container ${showImage ? "visible" : ""}`}>
         <Image
-          src="/mandarina.jpeg"
+          src="/mandarina.JPEG"
           alt="Mandarina"
           width={800}
           height={800}
@@ -57,7 +57,7 @@ export default function Hero() {
   const clickCountRef = useRef(0);
   const resetTimeoutRef = useRef<NodeJS.Timeout | null>(null);
 
-  const profileImage = fontMode === "glitch" ? "me.png" : "me-normal.jpeg";
+  const profileImage = fontMode === "glitch" ? "me.png" : "/me-normal.JPEG";
 
   const handleProfileClick = () => {
     clickCountRef.current += 1;

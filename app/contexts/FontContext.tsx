@@ -49,10 +49,6 @@ export function FontProvider({ children }: { children: ReactNode }) {
     }, 600);
   };
 
-  if (!mounted) {
-    return <>{children}</>;
-  }
-
   return (
     <FontContext.Provider value={{ fontMode, toggleFont, isTransitioning }}>
       {/* Overlay de transición glitch */}
