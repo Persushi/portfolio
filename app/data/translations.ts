@@ -10,16 +10,16 @@ export const translations = {
     hero: {
       greeting: "Hola, soy",
       name: "Mateo Persich",
-      title: "Backend Developer",
-      subtitle: "Programador Node.js",
-      description: "Tengo 26 años y programo desde hace más de 5 años, con experiencia en distintos proyectos y tecnologías. Me encanta viajar, practicar inglés y aprender cosas nuevas constantemente. En mi tiempo libre suelo participar en cursos de todo tipo; actualmente estoy muy metido en la música y la mezcla. Comparto mis días con mi gata Mandarina, que siempre anda cerca mientras trabajo.",
+      title: "Software Engineer",
+      subtitle: "TypeScript, Node.js y AWS",
+      description: "Tengo 6 años de experiencia construyendo productos con TypeScript, Node.js y AWS. Me interesan el transporte, los viajes y la localización. Fuera del trabajo estoy muy metido en la música y la mezcla, y comparto mis días con mi gata Mandarina, que siempre anda cerca mientras trabajo.",
       viewProjects: "Ver Experiencia",
       contactMe: "Contáctame"
     },
 about: {
   title: "Sobre Mí",
-  paragraph1: "Desarrollador backend con más de 5 años de experiencia profesional. La programación cambió mi vida durante la cuarentena y, desde entonces, estoy profundamente enganchado con la tecnología, especialmente con la inteligencia artificial.",
-  paragraph2: "He participado en una amplia variedad de proyectos, desde startups hasta sistemas productivos de alta demanda y escalabilidad, trabajando principalmente con TypeScript y servicios de AWS.",
+  paragraph1: "Software Engineer con 6 años de experiencia profesional. La programación cambió mi vida durante la cuarentena y, desde entonces, estoy profundamente enganchado con la tecnología, especialmente con la inteligencia artificial.",
+  paragraph2: "He trabajado en software de transporte sanitario, monitoreo de vehículos y localización en tiempo real, con trayectoria también en fintech y banca.",
   paragraph3: "Al final del día me gusta desconectar y probar recetas nuevas, aunque no es raro que se prenda el foquito y me den ganas de codear en horarios poco convencionales, cuando me siento más productivo. Me interesa conocer nuevas ciudades, por lo que prefiero el trabajo remoto o con posibilidad de relocalización.",
   location: "Córdoba, Argentina",
   status: "Buscando oportunidades remotas o con relocalización"
@@ -40,8 +40,8 @@ about: {
       items: {
         languages: ["JavaScript", "TypeScript", "Python", "Node.js", "Express", "NestJS", "React", "React Native", "Next.js", "Serverless"],
         databases: ["PostgreSQL", "MongoDB", "MySQL", "DynamoDB", "TypeORM", "Mongoose", "Redis"],
-        devops: ["AWS", "Google Cloud", "Azure DevOps", "Docker", "GitHub", "GitHub Actions", "GitLab", "CI/CD", "Backstage"],
-        tools: ["Jest", "DataDog", "CloudWatch", "WebSockets", "Android Studio", "Figma", "VS Code", "IntelliJ IDEA", "Cursor", "Claude.ai", "ChatGPT"]
+        devops: ["AWS", "Google Cloud", "Azure DevOps", "Docker", "GitHub", "GitHub Actions", "GitLab", "CI/CD", "Backstage", "AWS Lambda", "Step Functions"],
+        tools: ["Jest", "DataDog", "CloudWatch", "WebSockets", "Android Studio", "Figma", "VS Code", "IntelliJ IDEA", "Cursor", "Claude Code", "GitHub Copilot", "ChatGPT"]
       }
     },
     experience: {
@@ -49,22 +49,35 @@ about: {
       jobs: [
         {
           company: "AVENGA LATAM",
-          position: "Backend & Mobile Developer",
+          position: "Software Engineer (Contractor)",
           period: "JUN 2023 - PRESENTE",
           linkedIn: "https://www.linkedin.com/company/avenga",
-          industry: "Transporte & Registros Médicos",
+          industry: "Transporte sanitario",
           description: [
-            "Desarrollo de servicios serverless para un sistema de traslados hospitalarios de alta escalabilidad, trabajando con TypeScript y arquitectura AWS.",
-            "Desarrollo de aplicación móvil con React Native y Android Studio, siguiendo prototipos de Figma diseñados por un equipo UI/UX.",
-            "Mantenimiento y evolución de una aplicación de gestión de importaciones para clientes en Polonia.",
-            "Desarrollo de interfaz de monitoreo para vehículos eléctricos integrando scripts Python con dispositivos Raspberry Pi.",
-            "Colaboración directa con producto y gerencia de tecnología en decisiones de arquitectura y diseño."
+            "Servicios serverless en TypeScript sobre AWS para un sistema de logística de transporte sanitario con requisitos de alta disponibilidad.",
+            "Integración de localización en tiempo real para el sistema de transporte.",
+            "Aplicación móvil con React Native y Android Studio, siguiendo prototipos de Figma.",
+            "Frontend en React para el monitoreo de vehículos eléctricos, consumiendo scripts de Python sobre Raspberry Pi.",
+            "Mantenimiento de una aplicación de gestión de importaciones para clientes en Polonia.",
+            "Decisiones de arquitectura y diseño junto a producto y gerencia de tecnología."
           ],
           tags: ["TypeScript", "AWS", "Serverless", "React Native", "Android Studio", "Figma", "Azure DevOps", "Python", "CI/CD"]
         },
         {
+          company: "NIZTECH",
+          position: "Software Engineer",
+          period: "FEB 2026 - NOV 2026",
+          linkedIn: "",
+          industry: "Banca",
+          description: [
+            "Decisiones de arquitectura y escalabilidad en sistemas serverless para un banco privado.",
+            "Workflows de orquestación que integran funciones y servicios internos, priorizando disponibilidad y trazabilidad."
+          ],
+          tags: ["AWS Lambda", "Step Functions", "DynamoDB", "TypeScript", "NestJS", "Serverless"]
+        },
+        {
           company: "CHUBUT IT",
-          position: "Software Developer",
+          position: "Software Engineer",
           period: "SEP 2023 - SEP 2024",
           linkedIn: "https://www.linkedin.com/company/chubutit",
           industry: "DevOps & Gestión de Permisos",
@@ -78,21 +91,20 @@ about: {
         },
         {
           company: "PERSONAL PAY",
-          position: "Backend Developer",
+          position: "Software Engineer",
           period: "JUL 2022 - ABR 2023",
           linkedIn: "https://www.linkedin.com/company/personal-pay",
           industry: "Fintech",
           description: [
-            "Desarrollo de microservicios para una billetera virtual fintech que alcanzó más de 1 millón de usuarios activos.",
-            "Responsable del módulo de login, autenticación y seguridad de la plataforma.",
-            "Implementación de testing automatizado y tests de integración.",
-            "Monitorización y análisis de datos con DataDog, participación activa en brainstorming y mejora continua."
+            "Microservicios para una billetera digital con más de 1 millón de usuarios activos.",
+            "Testing automatizado y tests de integración.",
+            "Observabilidad con CloudWatch y DataDog, y guardias on-call."
           ],
           tags: ["NestJS", "Node.js", "Microservices", "DataDog", "GitLab", "Testing"]
         },
         {
           company: "ACCELEANATION",
-          position: "Full Stack Developer",
+          position: "Software Engineer",
           period: "NOV 2021 - NOV 2022",
           linkedIn: "https://www.linkedin.com/company/acceleanation",
           industry: "Acelerador de Ventas",
@@ -105,8 +117,8 @@ about: {
         },
         {
           company: "CTRADING",
-          position: "Backend Developer",
-          period: "OCT 2021 - ABR 2022",
+          position: "Software Engineer",
+          period: "OCT 2021 - MAR 2022",
           linkedIn: "https://www.linkedin.com/company/ctradingio",
           industry: "Exchanges & Criptomonedas",
           description: [
@@ -118,7 +130,7 @@ about: {
         },
         {
           company: "INTERMEDIA IT",
-          position: "Backend Developer",
+          position: "Software Engineer",
           period: "JUN 2021 - SEP 2021",
           linkedIn: "https://www.linkedin.com/company/intermedia-interactive-labs",
           industry: "Mobile & Streaming",
@@ -130,7 +142,7 @@ about: {
         },
         {
           company: "REPLACE IT",
-          position: "Full Stack Developer",
+          position: "Software Engineer",
           period: "DIC 2020 - MAY 2021",
           linkedIn: "https://www.linkedin.com/company/replaceit",
           industry: "Casino & Gaming",
@@ -167,16 +179,16 @@ about: {
     hero: {
       greeting: "Hi, I'm",
       name: "Mateo Persich",
-      title: "Backend Developer",
-      subtitle: "Node.js Programmer",
-      description: "I’m 26 years old and I’ve been working as a programmer for over 5 years, with experience across different projects and technologies. I enjoy traveling, practicing English, and constantly learning new things. In my free time, I like taking all kinds of courses—currently focused on music and mixing. I also share my day-to-day life with my cat, Mandarina, who often keeps me company while I work",
+      title: "Software Engineer",
+      subtitle: "TypeScript, Node.js & AWS",
+      description: "I have 6 years of experience building products with TypeScript, Node.js and AWS. I am interested in transport, travel and location. Outside work I am really into music and mixing, and I share my days with my cat, Mandarina, who often keeps me company while I work.",
       viewProjects: "View Experience",
       contactMe: "Contact Me"
     },
 about: {
   title: "About Me",
-  paragraph1: "Backend developer with over 5 years of professional experience. Programming changed my life during the lockdown, and since then I’ve been deeply engaged with technology, especially artificial intelligence.",
-  paragraph2: "I’ve worked on a wide range of projects, from startups to high-demand, highly scalable production systems, mainly using TypeScript and AWS services.",
+  paragraph1: "Software Engineer with 6 years of professional experience. Programming changed my life during the lockdown, and since then I have been deeply engaged with technology, especially artificial intelligence.",
+  paragraph2: "I have worked on medical transport software, vehicle monitoring and real-time location, with a background in fintech and banking too.",
   paragraph3: "At the end of the day, I enjoy disconnecting and trying new recipes, although it’s quite common for a spark to hit and make me want to code at unusual hours, when I feel most productive. I’m especially interested in discovering new cities, which is why I prefer remote work or relocation opportunities.",
   location: "Córdoba, Argentina",
   status: "Open to remote or relocation opportunities"
@@ -196,8 +208,8 @@ about: {
       items: {
         languages: ["JavaScript", "TypeScript", "Python", "Node.js", "Express", "NestJS", "React", "React Native", "Next.js", "Serverless"],
         databases: ["PostgreSQL", "MongoDB", "MySQL", "DynamoDB", "TypeORM", "Mongoose", "Redis"],
-        devops: ["AWS", "Google Cloud", "Azure DevOps", "Docker", "GitHub", "GitHub Actions", "GitLab", "CI/CD", "Backstage"],
-        tools: ["Jest", "DataDog", "CloudWatch", "WebSockets", "Android Studio", "Figma", "VS Code", "IntelliJ IDEA", "Cursor", "Claude.ai", "ChatGPT"]
+        devops: ["AWS", "Google Cloud", "Azure DevOps", "Docker", "GitHub", "GitHub Actions", "GitLab", "CI/CD", "Backstage", "AWS Lambda", "Step Functions"],
+        tools: ["Jest", "DataDog", "CloudWatch", "WebSockets", "Android Studio", "Figma", "VS Code", "IntelliJ IDEA", "Cursor", "Claude Code", "GitHub Copilot", "ChatGPT"]
       }
     },
     experience: {
@@ -205,22 +217,35 @@ about: {
       jobs: [
         {
           company: "AVENGA LATAM",
-          position: "Backend & Mobile Developer",
+          position: "Software Engineer (Contractor)",
           period: "JUN 2023 - PRESENT",
           linkedIn: "https://www.linkedin.com/company/avenga",
-          industry: "Transport & Medical Records",
+          industry: "Medical transport",
           description: [
-            "Development of serverless services for a highly scalable hospital transport system, working with TypeScript and AWS architecture.",
-            "Mobile application development with React Native and Android Studio, following Figma prototypes designed by a UI/UX team.",
-            "Maintenance and evolution of an import management application for clients in Poland.",
-            "Development of monitoring interface for electric vehicles integrating Python scripts with Raspberry Pi devices.",
-            "Direct collaboration with product and technology management on architecture and design decisions."
+            "Serverless TypeScript services on AWS for a high-availability medical transport logistics system.",
+            "Real-time location integrations for the transport system.",
+            "Mobile application with React Native and Android Studio, following Figma prototypes.",
+            "React front end for electric vehicle monitoring, consuming Python scripts running on Raspberry Pi.",
+            "Maintenance of an import management application for clients in Poland.",
+            "Architecture and design decisions with product and technology management."
           ],
           tags: ["TypeScript", "AWS", "Serverless", "React Native", "Android Studio", "Figma", "Azure DevOps", "Python", "CI/CD"]
         },
         {
+          company: "NIZTECH",
+          position: "Software Engineer",
+          period: "FEB 2026 - NOV 2026",
+          linkedIn: "",
+          industry: "Banking",
+          description: [
+            "Architecture and scalability decisions for serverless systems at a private bank.",
+            "Orchestration workflows across functions and internal services, prioritising availability and traceability."
+          ],
+          tags: ["AWS Lambda", "Step Functions", "DynamoDB", "TypeScript", "NestJS", "Serverless"]
+        },
+        {
           company: "CHUBUT IT",
-          position: "Software Developer",
+          position: "Software Engineer",
           period: "SEP 2023 - SEP 2024",
           linkedIn: "https://www.linkedin.com/company/chubutit",
           industry: "DevOps & Permissions Management",
@@ -234,21 +259,20 @@ about: {
         },
         {
           company: "PERSONAL PAY",
-          position: "Backend Developer",
+          position: "Software Engineer",
           period: "JUL 2022 - APR 2023",
           linkedIn: "https://www.linkedin.com/company/personal-pay",
           industry: "Fintech",
           description: [
-            "Development of microservices for a fintech digital wallet that reached over 1 million active users.",
-            "Responsible for the login, authentication, and security module of the platform.",
-            "Implementation of automated testing and integration tests.",
-            "Monitoring and data analysis with DataDog, active participation in brainstorming and continuous improvement."
+            "Microservices for a digital wallet with over 1 million active users.",
+            "Automated and integration testing.",
+            "Observability with CloudWatch and DataDog, and on-call shifts."
           ],
           tags: ["NestJS", "Node.js", "Microservices", "DataDog", "GitLab", "Testing"]
         },
         {
           company: "ACCELEANATION",
-          position: "Full Stack Developer",
+          position: "Software Engineer",
           period: "NOV 2021 - NOV 2022",
           linkedIn: "https://www.linkedin.com/company/acceleanation",
           industry: "Sales Accelerator",
@@ -261,8 +285,8 @@ about: {
         },
         {
           company: "CTRADING",
-          position: "Backend Developer",
-          period: "OCT 2021 - APR 2022",
+          position: "Software Engineer",
+          period: "OCT 2021 - MAR 2022",
           linkedIn: "https://www.linkedin.com/company/ctradingio",
           industry: "Exchanges & Cryptocurrency",
           description: [
@@ -274,7 +298,7 @@ about: {
         },
         {
           company: "INTERMEDIA IT",
-          position: "Backend Developer",
+          position: "Software Engineer",
           period: "JUN 2021 - SEP 2021",
           linkedIn: "https://www.linkedin.com/company/intermedia-interactive-labs",
           industry: "Mobile & Streaming",
@@ -286,7 +310,7 @@ about: {
         },
         {
           company: "REPLACE IT",
-          position: "Full Stack Developer",
+          position: "Software Engineer",
           period: "DEC 2020 - MAY 2021",
           linkedIn: "https://www.linkedin.com/company/replaceit",
           industry: "Casino & Gaming",

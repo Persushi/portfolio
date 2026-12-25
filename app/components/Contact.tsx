@@ -2,7 +2,7 @@
 "use client";
 
 import { useLanguage } from "../contexts/LanguageContext";
-import { Mail, Github, Linkedin, Phone, MapPin } from "lucide-react";
+import { Mail, Github, Linkedin, MapPin } from "lucide-react";
 
 export default function Contact() {
   const { t } = useLanguage();
@@ -25,12 +25,6 @@ export default function Contact() {
       title: t.contact.linkedin,
       value: "linkedin.com/in/mateo-persich",
       link: "https://www.linkedin.com/in/mateo-persich/"
-    },
-    {
-      icon: <Phone className="w-full h-full" strokeWidth={1.5} />,
-      title: t.contact.phone,
-      value: "+54 351 786 2723",
-      link: "tel:+543517862723"
     }
   ];
 
@@ -49,7 +43,7 @@ export default function Contact() {
             {t.contact.description}
           </p>
 
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 md:gap-4">
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 md:gap-4">
             {contactInfo.map((info, index) => (
               <a
                 key={index}
