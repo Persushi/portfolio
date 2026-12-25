@@ -25,9 +25,6 @@ about: {
   status: "Buscando oportunidades remotas o con relocalización"
 },
 
-    clients: {
-      title: "Clientes"
-    },
     skills: {
       title: "Habilidades & Tecnologías",
       description: "Experiencia en metodologías ágiles, diseño de arquitectura, documentación técnica, API REST, GraphQL, microservicios, arquitectura hexagonal, desarrollo móvil y buenas prácticas de desarrollo.",
@@ -193,9 +190,6 @@ about: {
   location: "Córdoba, Argentina",
   status: "Open to remote or relocation opportunities"
 },
-    clients: {
-      title: "Clients"
-    },
     skills: {
       title: "Skills & Technologies",
       description: "Experience in agile methodologies, architecture design, technical documentation, REST APIs, GraphQL, microservices, hexagonal architecture, mobile development, and best development practices.",
