@@ -3,14 +3,12 @@
 
 import Image from "next/image";
 import { useLanguage } from "../contexts/LanguageContext";
-import { useFont } from "../contexts/FontContext";
 import { useState, useRef } from "react";
 
 const CLICKS_TO_TRIGGER = 5;
 const CLICK_RESET_DELAY = 2000;
 
 function MandarinaTrigger() {
-  const { fontMode } = useFont();
   const [showImage, setShowImage] = useState(false);
   const hoverTimeoutRef = useRef<NodeJS.Timeout | null>(null);
 
@@ -33,7 +31,7 @@ function MandarinaTrigger() {
       onMouseEnter={handleMouseEnter}
       onMouseLeave={handleMouseLeave}
     >
-      <span className={`mandarina-text ${fontMode === "glitch" ? "cyber" : "normal"}`}>
+      <span className="mandarina-text normal">
         Mandarina
       </span>
       <span className={`mandarina-image-container ${showImage ? "visible" : ""}`}>
@@ -52,12 +50,9 @@ function MandarinaTrigger() {
 
 export default function Hero() {
   const { t } = useLanguage();
-  const { fontMode } = useFont();
   const [imageError, setImageError] = useState(false);
   const clickCountRef = useRef(0);
   const resetTimeoutRef = useRef<NodeJS.Timeout | null>(null);
-
-  const profileImage = fontMode === "glitch" ? "me.png" : "/me-normal.JPEG";
 
   const handleProfileClick = () => {
     clickCountRef.current += 1;
@@ -108,7 +103,7 @@ export default function Hero() {
                 {!imageError ? (
                   <div className="relative w-full h-full">
                     <Image
-                      src={profileImage}
+                      src="/me-normal.JPEG"
                       alt="Mateo Persich"
                       fill
                       className="object-cover object-top"
